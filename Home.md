@@ -7,4 +7,4 @@
 * [Make Installer](http://gnuwin32.sourceforge.net/downlinks/make.php) from [GNUWin32](http://gnuwin32.sourceforge.net/packages/make.htm) for automating the build without using IDE.
 * [cppcheck](http://cppcheck.sourceforge.net/) for Static Analysis.
 * [Doxygen](https://www.doxygen.nl/download.html) for generating documents.
-* To run **cppcheck ** and **doxygen** commands from terminal, find and add **cppcheck.exe** and **doxygen.exe** locations to [PATH variable in Windows](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
+* To run **cppcheck** and **doxygen** commands from terminal, find and add **cppcheck.exe** and **doxygen.exe** locations to [PATH variable in Windows](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/)
